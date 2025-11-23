@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">OxyAi</string>
+    <string name="title_activity_main">OxyAi</string>
+    <string name="package_name">com.oxyai.app</string>
+    <string name="custom_url_scheme">com.oxyai.app</string>
+</resources>

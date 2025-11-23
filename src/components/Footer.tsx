@@ -41,8 +41,8 @@ const Footer = () => {
             <h4 className="font-semibold mb-4">Contact</h4>
             <p className="text-sm text-muted-foreground">
               Pentru întrebări sau feedback, contactează-ne la{" "}
-              <a href="mailto:contact@oxyai.com" className="text-primary hover:underline">
-                contact@oxyai.com
+              <a href="mailto:oxyai@cybergal.com" className="text-primary hover:underline">
+                oxyai@cybergal.com
               </a>
             </p>
           </div>
